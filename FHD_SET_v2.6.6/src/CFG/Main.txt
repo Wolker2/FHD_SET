@@ -1,0 +1,3039 @@
+# root_sorted=1
+BV { [srt=1]
+    OnLoad {
+        85_FHDSETv1=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETv1.Boot'));
+        86_FHDSETLocator=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETLocator.SearchBoot'));
+    }
+    OnStart { [srt=1]
+        0DayScripts {
+            85_FHDSETv1=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETv1.Boot'));
+            86_FHDSETLocator=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETLocator.SearchBoot'));
+        }
+    }
+}
+ML { [srt=1]
+    CfgSettings {
+        OnEnterCode { [srt=1]
+            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.PositionTab'));
+        }
+        Panel {
+            Panel {
+                Panel {
+                }
+                Panel {
+                }
+                Panel {
+                    Active=False
+                    MouseBlocking=False
+                    Name=FHD_SU_Panel
+                    Pos=237,107,-15
+                    Size=430,1200
+                    Label { [srt=1]
+                        Caption=FHD_SafeUninstall.UI.Title
+                        Font=Font.2Ranger
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_Title
+                        Pos=18,16,-2
+                        Size=360,26
+                        TextColor=255,255,255
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Caption=0
+                        Font=Font.2Small
+                        Name=FHD_SU_PageState
+                        Pos=0,0,0
+                        Size=1,1
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl1
+                        Pos=18,56,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod1
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',1);
+                        }
+                        Pos=252,52,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl2
+                        Pos=18,91,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod2
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',2);
+                        }
+                        Pos=252,87,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl3
+                        Pos=18,126,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod3
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',3);
+                        }
+                        Pos=252,122,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl4
+                        Pos=18,161,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod4
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',4);
+                        }
+                        Pos=252,157,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl5
+                        Pos=18,196,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod5
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',5);
+                        }
+                        Pos=252,192,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl6
+                        Pos=18,231,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod6
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',6);
+                        }
+                        Pos=252,227,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl7
+                        Pos=18,266,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod7
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',7);
+                        }
+                        Pos=252,262,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl8
+                        Pos=18,301,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod8
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',8);
+                        }
+                        Pos=252,297,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl9
+                        Pos=18,336,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod9
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',9);
+                        }
+                        Pos=252,332,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl10
+                        Pos=18,371,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod10
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',10);
+                        }
+                        Pos=252,367,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl11
+                        Pos=18,406,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod11
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',11);
+                        }
+                        Pos=252,402,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl12
+                        Pos=18,441,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod12
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',12);
+                        }
+                        Pos=252,437,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl13
+                        Pos=18,476,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod13
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',13);
+                        }
+                        Pos=252,472,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl14
+                        Pos=18,511,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod14
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',14);
+                        }
+                        Pos=252,507,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl15
+                        Pos=18,546,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod15
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',15);
+                        }
+                        Pos=252,542,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl16
+                        Pos=18,581,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod16
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',16);
+                        }
+                        Pos=252,577,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl17
+                        Pos=18,616,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod17
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',17);
+                        }
+                        Pos=252,612,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl18
+                        Pos=18,651,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod18
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',18);
+                        }
+                        Pos=252,647,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl19
+                        Pos=18,686,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod19
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',19);
+                        }
+                        Pos=252,682,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl20
+                        Pos=18,721,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod20
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',20);
+                        }
+                        Pos=252,717,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl21
+                        Pos=18,756,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod21
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',21);
+                        }
+                        Pos=252,752,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl22
+                        Pos=18,791,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod22
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',22);
+                        }
+                        Pos=252,787,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl23
+                        Pos=18,826,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod23
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',23);
+                        }
+                        Pos=252,822,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl24
+                        Pos=18,861,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod24
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',24);
+                        }
+                        Pos=252,857,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Center
+                        Name=FHD_SU_ModLbl25
+                        Pos=18,896,-2
+                        Size=224,20
+                        TextColor=255,255,255
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.BtnCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Mod25
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RunButton'),'btn_idx',25);
+                        }
+                        Pos=252,892,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                }
+                Panel {
+                    Active=True
+                    MouseBlocking=False
+                    Name=FHD_SU_TabBar
+                    Pos=69,581,-12
+                    PosAutoCorrection=True
+                    PosAutoCorrectionXCoef=0.0
+                    PosAutoCorrectionYCoef=1.0
+                    Size=124,25
+                    GraphButton { [srt=1]
+                        Active=True
+                        Caption=FHD_SafeUninstall.UI.TabCaption
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Tab
+                        OnPressCode { [srt=1]
+                            0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.OpenPanel'));
+                        }
+                        Pos=0,0,-2
+                        Size=124,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=255,255,255
+                    }
+                    Image { [srt=1]
+                        Active=False
+                        Image=GI,Bm.FormOptions2.2PageD
+                        Name=FHD_SU_TabActive
+                        Pos=0,0,-3
+                        Size=124,25
+                    }
+                    Label { [srt=1]
+                        Active=False
+                        Caption=FHD_SafeUninstall.UI.TabCaption
+                        Font=Font.2Ranger
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_TabActiveLbl
+                        Pos=0,0,-4
+                        Size=124,25
+                        TextColor=0,0,0
+                    }
+                }
+                Panel {
+                    Active=False
+                    MouseBlocking=False
+                    Name=FHD_SU_Footer
+                    Pos=237,519,-15
+                    PosAutoCorrection=True
+                    PosAutoCorrectionXCoef=0.0
+                    PosAutoCorrectionYCoef=1.0
+                    Size=430,100
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=<
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Prev
+                        OnPressCode { [srt=1]
+                            0000=int fsu_p=0+InterfaceText('CfgSettings','FHD_SU_PageState'); if(fsu_p>0) InterfaceText('CfgSettings','FHD_SU_PageState',fsu_p-1); ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RenderPage'));
+                        }
+                        Pos=18,0,-2
+                        Size=44,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    GraphButton { [srt=1]
+                        Active=False
+                        Caption=>
+                        Font=Font.2Ranger
+                        ImageDown=GI,Bm.FormOptions2.2PageD
+                        ImageNormal=GI,Bm.FormOptions2.2PageN
+                        ImageNormalA=GI,Bm.FormOptions2.2PageA
+                        KindX=Center
+                        KindY=Center
+                        Name=FHD_SU_Next
+                        OnPressCode { [srt=1]
+                            0000=int fsu_p=0+InterfaceText('CfgSettings','FHD_SU_PageState'); InterfaceText('CfgSettings','FHD_SU_PageState',fsu_p+1); ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.RenderPage'));
+                        }
+                        Pos=70,0,-2
+                        Size=44,25
+                        Style=Style.GB.SoundNormal
+                        TextColor=0,0,0
+                    }
+                    Label { [srt=1]
+                        Caption=FHD_SafeUninstall.UI.ReadyHint
+                        Font=Font.2Small
+                        KindX=Left
+                        KindY=Top
+                        Name=FHD_SU_Status
+                        Pos=18,32,-2
+                        Size=360,68
+                        TextColor=255,255,255
+                        WordWrap=True
+                    }
+                }
+                Panel {
+                    Active=False
+                    MouseBlocking=False
+                    MouseBlockingTest=True
+                    Name=FHD_SU_CloseLeft
+                    Pos=69,157,-4
+                    Size=124,270
+                    OnMouseEnterCode { [srt=1]
+                        0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.ClosePanel'));
+                    }
+                }
+                Panel {
+                    Active=False
+                    MouseBlocking=False
+                    MouseBlockingTest=True
+                    Name=FHD_SU_CloseTop
+                    Pos=62,5,-4
+                    Size=620,76
+                    OnMouseEnterCode { [srt=1]
+                        0000=ExecuteCodeFromString(GenerateCodeStringFromBlock('FHD_SafeUninstall.CodeV2.ClosePanel'));
+                    }
+                }
+            }
+        }
+    }
+    FHDSETLocatorList { [srt=1]
+        Border=0,0,1024,768
+        CodeBeforeRun {
+            001=int screenX=GetGameOptions('ResolutionX');
+            002=int screenY=GetGameOptions('ResolutionY');
+            003=CustomInterfaceSize('MainPanel',screenX,screenY);
+            004=CustomInterfaceSize('BGBuf',screenX,screenY);
+            005=CustomInterfacePos('Window',(screenX-960)/2,(screenY-620)/2);
+            006=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETLocator.FillSearchTable'));
+        }
+        Panel { [srt=1]
+            GraphBuf { [srt=1]
+                Name=BGBuf
+                Pos=0,0,9
+                Size=1024,768
+            }
+            Name=MainPanel
+            Panel { [srt=1]
+                Frame { [srt=1]
+                    Color=70,130,150
+                    ColorFill=15,26,38
+                    Fill=True
+                    Kind=Rect
+                    Name=Backdrop
+                    Pos=0,0,3
+                    Size=960,620
+                }
+                GraphButton { [srt=1]
+                    ImageDown=GI,Bm.FormShip2.2HoldLeftD
+                    ImageNormal=GI,Bm.FormShip2.2HoldLeftN
+                    ImageNormalA=GI,Bm.FormShip2.2HoldLeftA
+                    Kind=Normal
+                    KindHit=Graph
+                    Name=Prev
+                    OnPressCode {
+                        001=CloseCustomForm(2);
+                    }
+                    Pos=22,568,-3
+                    Size=20,36
+                    Style=Style.GB.SoundNormal
+                    UpOnlyDown=True
+                }
+                GraphButton { [srt=1]
+                    ImageDown=GI,Bm.FormShip2.2HoldRightD
+                    ImageNormal=GI,Bm.FormShip2.2HoldRightN
+                    ImageNormalA=GI,Bm.FormShip2.2HoldRightA
+                    Kind=Normal
+                    KindHit=Graph
+                    Name=Next
+                    OnPressCode {
+                        001=CloseCustomForm(3);
+                    }
+                    Pos=348,568,-3
+                    Size=20,36
+                    Style=Style.GB.SoundNormal
+                    UpOnlyDown=True
+                }
+                GraphButton { [srt=1]
+                    ImageDown=GI,Bm.FormCount2.2CloseD
+                    ImageNormal=GI,Bm.FormCount2.2CloseN
+                    ImageNormalA=GI,Bm.FormCount2.2CloseA
+                    Kind=Normal
+                    KindHit=Graph
+                    Name=Cancel
+                    OnPressCode {
+                        001=CloseCustomForm(1);
+                    }
+                    Pos=750,568,-3
+                    Size=48,21
+                    Style=Style.GB.SoundNormal
+                    UpOnlyDown=True
+                }
+                GraphButton { [srt=1]
+                    ImageDown=GI,Bm.FormCount2.2OkD
+                    ImageNormal=GI,Bm.FormCount2.2OkN
+                    ImageNormalA=GI,Bm.FormCount2.2OkA
+                    Kind=Normal
+                    KindHit=Graph
+                    Name=Done
+                    OnPressCode {
+                        001=CloseCustomForm(18);
+                    }
+                    Pos=590,568,-3
+                    Size=48,21
+                    Style=Style.GB.SoundNormal
+                    UpOnlyDown=True
+                }
+                Label { [srt=1]
+                    AlignX=Left
+                    AlignY=CenterEx
+                    Font=Font.2Ranger
+                    Name=Title
+                    Pos=22,10,-2
+                    Size=916,32
+                    TextColor=230,240,245
+                }
+                Label { [srt=1]
+                    AlignX=Left
+                    AlignY=CenterEx
+                    Font=Font.2Normal
+                    Name=Page
+                    Pos=22,46,-2
+                    Size=916,26
+                    TextColor=230,240,245
+                }
+                Label { [srt=1]
+                    AlignX=Left
+                    AlignY=CenterEx
+                    Font=Font.2Small
+                    Name=Hint
+                    Pos=22,526,-2
+                    Size=916,26
+                    Text=FHDSETLocatorUI.Hint
+                    TextColor=230,240,245
+                }
+                Label { [srt=1]
+                    AlignX=Left
+                    AlignY=CenterEx
+                    Font=Font.2Normal
+                    Name=PrevCaption
+                    Pos=50,564,-2
+                    Size=170,29
+                    Text=FHDSETLocatorUI.PrevCaption
+                    TextColor=230,240,245
+                }
+                Label { [srt=1]
+                    AlignX=Left
+                    AlignY=CenterEx
+                    Font=Font.2Normal
+                    Name=NextCaption
+                    Pos=377,564,-2
+                    Size=180,29
+                    Text=FHDSETLocatorUI.NextCaption
+                    TextColor=230,240,245
+                }
+                Label { [srt=1]
+                    AlignX=Left
+                    AlignY=CenterEx
+                    Font=Font.2Normal
+                    Name=DoneCaption
+                    Pos=620,564,-2
+                    Size=120,29
+                    Text=FHDSETLocatorUI.DoneCaption
+                    TextColor=230,240,245
+                }
+                Name=Window
+                Panel { [srt=1]
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=PlanetHeads0
+                        Pos=22,0,-2
+                        Size=260,26
+                        Text=FHDSETLocatorUI.PlanetHeads0
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=PlanetHeads1
+                        Pos=287,0,-2
+                        Size=220,26
+                        Text=FHDSETLocatorUI.PlanetHeads1
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=PlanetHeads2
+                        Pos=512,0,-2
+                        Size=265,26
+                        Text=FHDSETLocatorUI.PlanetHeads2
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=PlanetHeads3
+                        Pos=782,0,-2
+                        Size=158,26
+                        Text=FHDSETLocatorUI.PlanetHeads3
+                        TextColor=230,240,245
+                    }
+                    Name=PlanetHeads
+                    Pos=0,78,-1
+                    Size=950,26
+                }
+                Panel { [srt=1]
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=ProbeHeads0
+                        Pos=46,0,-2
+                        Size=75,26
+                        Text=FHDSETLocatorUI.ProbeHeads0
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=ProbeHeads1
+                        Pos=126,0,-2
+                        Size=300,26
+                        Text=FHDSETLocatorUI.ProbeHeads1
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=ProbeHeads2
+                        Pos=431,0,-2
+                        Size=90,26
+                        Text=FHDSETLocatorUI.ProbeHeads2
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=ProbeHeads3
+                        Pos=526,0,-2
+                        Size=133,26
+                        Text=FHDSETLocatorUI.ProbeHeads3
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=ProbeHeads4
+                        Pos=664,0,-2
+                        Size=133,26
+                        Text=FHDSETLocatorUI.ProbeHeads4
+                        TextColor=230,240,245
+                    }
+                    Label { [srt=1]
+                        AlignX=Left
+                        AlignY=CenterEx
+                        Font=Font.2SmallBold
+                        Name=ProbeHeads5
+                        Pos=802,0,-2
+                        Size=138,26
+                        Text=FHDSETLocatorUI.ProbeHeads5
+                        TextColor=230,240,245
+                    }
+                    Name=ProbeHeads
+                    Pos=0,78,-1
+                    Size=950,26
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose0
+                        OnPressCode {
+                            001=CloseCustomForm(4);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row0
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText0
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain0
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet0C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet0C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet0C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet0C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet0
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe0C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe0C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe0C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe0C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe0C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe0C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe0
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,108,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose1
+                        OnPressCode {
+                            001=CloseCustomForm(5);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row1
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText1
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain1
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet1C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet1C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet1C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet1C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet1
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe1C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe1C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe1C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe1C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe1C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe1C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe1
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,137,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose2
+                        OnPressCode {
+                            001=CloseCustomForm(6);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row2
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText2
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain2
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet2C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet2C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet2C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet2C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet2
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe2C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe2C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe2C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe2C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe2C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe2C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe2
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,166,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose3
+                        OnPressCode {
+                            001=CloseCustomForm(7);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row3
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText3
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain3
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet3C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet3C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet3C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet3C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet3
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe3C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe3C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe3C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe3C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe3C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe3C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe3
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,195,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose4
+                        OnPressCode {
+                            001=CloseCustomForm(8);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row4
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText4
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain4
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet4C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet4C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet4C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet4C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet4
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe4C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe4C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe4C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe4C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe4C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe4C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe4
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,224,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose5
+                        OnPressCode {
+                            001=CloseCustomForm(9);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row5
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText5
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain5
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet5C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet5C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet5C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet5C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet5
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe5C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe5C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe5C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe5C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe5C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe5C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe5
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,253,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose6
+                        OnPressCode {
+                            001=CloseCustomForm(10);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row6
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText6
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain6
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet6C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet6C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet6C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet6C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet6
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe6C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe6C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe6C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe6C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe6C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe6C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe6
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,282,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose7
+                        OnPressCode {
+                            001=CloseCustomForm(11);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row7
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText7
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain7
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet7C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet7C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet7C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet7C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet7
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe7C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe7C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe7C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe7C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe7C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe7C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe7
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,311,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose8
+                        OnPressCode {
+                            001=CloseCustomForm(12);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row8
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText8
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain8
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet8C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet8C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet8C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet8C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet8
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe8C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe8C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe8C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe8C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe8C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe8C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe8
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,340,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose9
+                        OnPressCode {
+                            001=CloseCustomForm(13);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row9
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText9
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain9
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet9C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet9C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet9C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet9C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet9
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe9C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe9C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe9C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe9C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe9C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe9C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe9
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,369,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose10
+                        OnPressCode {
+                            001=CloseCustomForm(14);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row10
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText10
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain10
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet10C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet10C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet10C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet10C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet10
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe10C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe10C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe10C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe10C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe10C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe10C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe10
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,398,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose11
+                        OnPressCode {
+                            001=CloseCustomForm(15);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row11
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText11
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain11
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet11C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet11C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet11C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet11C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet11
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe11C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe11C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe11C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe11C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe11C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe11C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe11
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,427,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose12
+                        OnPressCode {
+                            001=CloseCustomForm(16);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row12
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText12
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain12
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet12C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet12C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet12C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet12C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet12
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe12C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe12C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe12C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe12C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe12C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe12C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe12
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,456,-1
+                    Size=950,29
+                }
+                Panel { [srt=1]
+                    GraphButton { [srt=1]
+                        ImageDown=GI,Bm.FormCount2.2AddD
+                        ImageNormal=GI,Bm.FormCount2.2AddN
+                        ImageNormalA=GI,Bm.FormCount2.2AddA
+                        Kind=Normal
+                        KindHit=Rect
+                        Name=Choose13
+                        OnPressCode {
+                            001=CloseCustomForm(17);
+                        }
+                        Pos=17,4,-3
+                        Size=21,21
+                        Style=Style.GB.SoundNormal
+                        UpOnlyDown=True
+                    }
+                    Name=Row13
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=PlainText13
+                            Pos=46,0,-2
+                            Size=894,29
+                            TextColor=230,240,245
+                        }
+                        Name=Plain13
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet13C0
+                            Pos=22,0,-2
+                            Size=260,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet13C1
+                            Pos=287,0,-2
+                            Size=220,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet13C2
+                            Pos=512,0,-2
+                            Size=265,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Small
+                            Name=Planet13C3
+                            Pos=782,0,-2
+                            Size=158,29
+                            TextColor=230,240,245
+                        }
+                        Name=Planet13
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Panel { [srt=1]
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe13C0
+                            Pos=46,0,-2
+                            Size=75,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe13C1
+                            Pos=126,0,-2
+                            Size=300,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe13C2
+                            Pos=431,0,-2
+                            Size=90,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe13C3
+                            Pos=526,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe13C4
+                            Pos=664,0,-2
+                            Size=133,29
+                            TextColor=230,240,245
+                        }
+                        Label { [srt=1]
+                            AlignX=Left
+                            AlignY=CenterEx
+                            Font=Font.2Normal
+                            Name=Probe13C5
+                            Pos=802,0,-2
+                            Size=138,29
+                            TextColor=230,240,245
+                        }
+                        Name=Probe13
+                        Pos=0,0,0
+                        Size=950,29
+                    }
+                    Pos=0,485,-1
+                    Size=950,29
+                }
+                Pos=32,56,0
+                Size=960,620
+                Style=Style.Window.2Simple
+            }
+            Pos=0,0,0
+            Size=1024,768
+        }
+    }
+    Planet { [srt=1]
+        Panel { [srt=1]
+            OnMouseEnterCode { [srt=1]
+                FHDSET_AutoBoot=if(Player()){if(ShipFindCustomShipInfoByType(Player(),'FHDSETV1_Runtime')<0){ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETv1.Boot'));if(CurrentForm()=='Ship')UpdateFormShip();}}
+            }
+        }
+    }
+    RuinsTalk { [srt=1]
+        Panel { [srt=1]
+            OnMouseEnterCode { [srt=1]
+                FHDSET_AutoBoot=if(Player()){if(ShipFindCustomShipInfoByType(Player(),'FHDSETV1_Runtime')<0){ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETv1.Boot'));if(CurrentForm()=='Ship')UpdateFormShip();}}
+            }
+        }
+    }
+    Ship { [srt=1]
+        Panel { [srt=1]
+            OnMouseEnterCode { [srt=1]
+                FHDSET_AutoBoot=if(Player()){if(ShipFindCustomShipInfoByType(Player(),'FHDSETV1_Runtime')<0){ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDSETv1.Boot'));if(CurrentForm()=='Ship')UpdateFormShip();}}
+            }
+        }
+    }
+}
