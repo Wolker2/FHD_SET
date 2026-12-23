@@ -1,0 +1,14 @@
+Bm {
+    ItemsUseless {
+        2FHDSET_SearchTool_s=Mods\FHD_MODS\FHD_SET\DATA\ItemsUseless\2FHDSET_SearchTool_s.gi
+    }
+    Items {
+        2FHDSET_SearchModule_s=Mods\FHD_MODS\FHD_SET\DATA\ItemsUseless\2FHDSET_SearchTool_s.gi
+        2FHDSET_SearchModule_ab=Mods\FHD_MODS\FHD_SET\DATA\ItemsUseless\2FHDSET_SearchTool_s.gi
+        2FHDSET_SearchModule_i=Mods\FHD_MODS\FHD_SET\DATA\ItemsUseless\2FHDSET_SearchTool_i.gi
+        2FHDSET_SearchModule_a=Mods\FHD_MODS\FHD_SET\DATA\ItemsUseless\2FHDSET_SearchTool_a.gai
+    }
+    FHDSET {
+        2SearchFrame=Mods\FHD_MODS\FHD_SET\DATA\UI\2FHDSET_SearchFrame.gi
+    }
+}
